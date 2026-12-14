@@ -36,7 +36,7 @@ function MediaKitBody() {
       </p>
 
       <a
-        href="/Media%20Kit.pdf"
+        href="/Media%20Kit.pdf?v=q4-2026"
         download
         className="inline-block px-8 py-4 rounded-full bg-madds-maroon text-white text-xl font-semibold shadow-md hover:opacity-90 transition"
       >
@@ -47,7 +47,7 @@ function MediaKitBody() {
         Want to see the podcast in action? Keep scrolling to see high-engagement moments from the podcast and one of our top performing social media posts.
       </p>
       <p className="mt-4 text-sm">
-        *media kit data will be refreshed August 1, 2026
+        *media kit data will be refreshed April 1, 2027
       </p>
     </section>
 
