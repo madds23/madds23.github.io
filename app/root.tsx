@@ -6,11 +6,17 @@ import {
   Scripts,
   ScrollRestoration,
 } from "react-router";
-import { library } from "@fortawesome/fontawesome-svg-core";
+import { library, config } from "@fortawesome/fontawesome-svg-core";
 import { fas } from "@fortawesome/free-solid-svg-icons";
+import "@fortawesome/fontawesome-svg-core/styles.css";
 
 import type { Route } from "./+types/root";
 import "./app.css";
+
+// The icon stylesheet is bundled with ours above rather than injected by the library at
+// run time. Without this, icons paint at their full viewBox - the navbar hamburger lands
+// at 106x122px - until the script runs and shrinks them.
+config.autoAddCss = false;
 
 library.add(fas);
 
