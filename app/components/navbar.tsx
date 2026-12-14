@@ -25,6 +25,9 @@ export function Navbar() {
       <NavLink to="/listen">
         About the Podcast
       </NavLink>
+      <NavLink to="/mmas">
+        Madds Music Awards
+      </NavLink>
       <NavLink to="/media-kit">
         Media Kit
       </NavLink>
