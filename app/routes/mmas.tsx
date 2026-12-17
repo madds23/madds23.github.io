@@ -12,8 +12,8 @@ export function meta({ }: Route.MetaArgs) {
     ];
 }
 
-/** The livestream does not exist until the stream is created on December 16, 2026. */
-const STREAM_URL = "https://youtube.com/@musicbymadds_podcast";
+/** The December 18, 2026 livestream on YouTube. */
+const STREAM_URL = "https://www.youtube.com/live/IvkYp0GhnME";
 
 const CATEGORIES = [
     {
@@ -144,7 +144,7 @@ function MmasBody() {
                 <p className="text-2xl md:text-3xl font-bold leading-tight">
                     December 18, 2026<br />7 p.m. MST
                 </p>
-                <PillLink href={STREAM_URL}>Link Live Dec 16</PillLink>
+                <PillLink href={STREAM_URL}>Watch Live</PillLink>
             </div>
             <img src="/mmas_stream.webp" alt="Madds Music Awards, presented by The Music by Madds Podcast" className="max-h-[340px] w-auto max-w-full" />
         </section>
